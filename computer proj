@@ -1,0 +1,18 @@
+<html>
+<head>
+<title><b>Computer project<//b></title>
+<link href="C:\Users\shamh\Desktop\fareed project\firstcss.css" rel="stylesheet">
+</head><br>
+<br>
+<body align="center">
+<form>
+Username:<input type="text" value="Enter your username"><br><br>
+First name:<input type="text" value="Enter your first name"><br><br>
+Last name:<input type="text" value="Enter your last name"><br><br>
+Password:<input type="password"><br><br>
+<input type="submit" value="register">&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<input type = "reset" value="reset">
+</form>
+</body>
+</html>
+body {
+background-color:paleturquoise;
