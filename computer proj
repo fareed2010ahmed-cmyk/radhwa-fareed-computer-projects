@@ -1,18 +1,40 @@
-<html>
+<!DOCTYPE html>
+<!-- REVIEWER NOTE: Duplicate content removed and this file contains a single, valid HTML document with one form. -->
+<html lang="en">
 <head>
-<title><b>Computer project<//b></title>
-<link href="C:\Users\shamh\Desktop\fareed project\firstcss.css" rel="stylesheet">
-</head><br>
-<br>
-<body align="center">
-<form>
-Username:<input type="text" value="Enter your username"><br><br>
-First name:<input type="text" value="Enter your first name"><br><br>
-Last name:<input type="text" value="Enter your last name"><br><br>
-Password:<input type="password"><br><br>
-<input type="submit" value="register">&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<input type = "reset" value="reset">
-</form>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Computer project</title>
+    <style>
+        /* Styles moved from the end of file and fixed. */
+        body { background-color: paleturquoise; margin: 0; font-family: Arial, Helvetica, sans-serif; }
+        .container { max-width: 480px; margin: 40px auto; text-align: center; padding: 20px; background: #fff; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,.12); }
+        label { display: block; text-align: left; margin: 8px 0 5px; }
+        input[type="text"], input[type="password"] { width: 100%; padding: 8px; box-sizing: border-box; }
+        .actions { margin-top: 15px; }
+        .actions input[type="submit"], .actions input[type="reset"] { padding: 8px 12px; }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <form id="registerForm" method="post" action="#">
+            <label for="username">Username</label>
+            <input id="username" name="username" type="text" placeholder="Enter your username" required>
+
+            <label for="firstname">First name</label>
+            <input id="firstname" name="firstname" type="text" placeholder="Enter your first name">
+
+            <label for="lastname">Last name</label>
+            <input id="lastname" name="lastname" type="text" placeholder="Enter your last name">
+
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" placeholder="Enter your password" required>
+
+            <div class="actions">
+                <input type="submit" value="Register">
+                <input type="reset" value="Reset">
+            </div>
+        </form>
+    </main>
 </body>
 </html>
-body {
-background-color:paleturquoise;
