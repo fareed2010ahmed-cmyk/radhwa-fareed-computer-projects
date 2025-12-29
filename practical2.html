@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html><head><Title>My practical fareed</Title>
+<link rel="stylesheet" href="practical.css"></head>
+<body>
+    <h1>My form</h1>
+
+        <form class="form-border" action="mailto:fareedahmed2010@gmail.com" method="GET" enctype="text/plain" target="_blank">
+        <div>
+            <label for="fname" id="fname">FIRST NAME</label>
+            <input type="text" id="fname" placeholder="Enter your first name">
+        </div>
+        <br>
+        <div>
+        <label for="male" id="male">Male</label>
+        <input type="radio" id="male" name="gender">
+        <label for="female" id="female">Female</label>
+        <input type="radio" id="female" name="gender">
+        <label for="rathernotsay" id="rathernotsay">Rather not say</label>
+        <input type="radio" id="rathernotsay" name="gender">
+    </div>
+    <br>
+    <div>
+        <label for="pword" id="pword">Password</label>
+      <input type="password" id="pword"> 
+    </div>
+    <br>
+    <div>
+        <label for="courses" id="courses">SELECT YOUR COURSE</label>
+<select id="courses">
+    <option name="courses">Science</option>
+    <option name="courses">Maths</option>
+    <option name="courses">Economics</option>
+    <option name="courses">Computer science</option>
+</select>
+    </div>
+    <br>
+    <div>
+    <label for="timing">Choose your timing:</label>
+<input list="timing-options" id="timing" name="timing" />
+<datalist id="timing-options">
+  <option value="Morning"></option>
+  <option value="Moon"></option>
+  <option value="Night"></option>
+</datalist>
+</div>
+<br>
+    <div><input type="submit" name="submit"></div>
+    <br>
+    <div><input type="reset" name="reset"></div>
+    </form>
+</body></html>

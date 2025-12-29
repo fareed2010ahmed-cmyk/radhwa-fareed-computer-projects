@@ -1,0 +1,11 @@
+h1{background-color: red;}
+body{background-color:turquoise;
+text-align:center;}
+.form-border {background-color: azure;
+color: rebeccapurple;
+  border: 2px solid #0000FF;
+  padding: 15px;  margin: 20px; 
+  border-radius: 10px;
+  width: 300px;
+  margin-left: auto;
+  margin-right: auto;}
